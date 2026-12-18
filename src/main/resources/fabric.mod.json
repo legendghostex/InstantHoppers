@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "instant_hoppers",
+  "version": "${version}",
+  "name": "Instant Hoppers",
+  "description": "Removes or shortens the 8-tick hopper cooldown. Modes: INSTANT, FAST, VANILLA.",
+  "authors": ["Instant Hoppers"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.instanthoppers.InstantHoppers"] },
+  "mixins": ["instant_hoppers.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
